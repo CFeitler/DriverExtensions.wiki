@@ -78,7 +78,7 @@ Please remark, that the internal list holding all the advised variables is not c
       });
 ```
 ## Subscribing to - Advising - a variable
-Whenever a valriable is subscribed (also advised) by zenon to the driver extension, the symbolic address is used as topic for the MQTT client to subscribe at the broker.
+Whenever a variable is subscribed (also advised) by zenon to the driver extension, the symbolic address is used as topic for the MQTT client to subscribe at the broker.
 
 ```csharp
 public async Task<bool> SubscribeAsync(string symbolicAddress)
